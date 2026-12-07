@@ -5,6 +5,8 @@ Writes one line of plain text -- a cat's name and the reason for it --
 to /output/entry.txt.
 """
 
+# One fond, specific sentence in the owner's voice: name first, reason second.
+
 import os
 
 LINE = (
